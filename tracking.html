@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تتبع تفصيلي لطلبك في Dry Clean الألماني - معرفة حالة الطلب بالتفصيل، موعد التسليم، المندوب، والمبلغ المستحق.">
+    <meta name="keywords" content="متابعة الطلب, تتبع تفصيلي, حالة الطلب, Dry Clean الألماني, مغسلة, غسيل جاف">
+    <meta name="author" content="Dry Clean الألماني">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Dry Clean الألماني | متابعة الطلب">
+    <meta property="og:description" content="تتبع تفصيلي لطلبك ومعرفة كل مراحل الغسيل والتسليم في Dry Clean الألماني.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dryclean-german.com/tracking">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:site_name" content="Dry Clean الألماني">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dry Clean الألماني | متابعة الطلب">
+    <meta name="twitter:description" content="تتبع تفصيلي لطلبك ومعرفة كل مراحل الغسيل والتسليم.">
+
+    <title>Dry Clean الألماني | متابعة الطلب</title>
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- شاشة التحميل -->
+    <div class="loading-screen">
+        <div class="loading-logo">Dry Clean <span>الألماني</span></div>
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- شاشة التراكب للقائمة الجوال -->
+    <div class="nav-overlay"></div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <div class="brand-icon"><i class="fas fa-tshirt"></i></div>
+                <span>Dry Clean <span style="color:var(--secondary)">الألماني</span></span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html">من نحن</a>
+                <a href="services.html">خدماتنا</a>
+                <a href="prices.html">الأسعار</a>
+                <a href="orders.html">تتبع الطلب</a>
+                <a href="contact.html">تواصل معنا</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="admin/index.php" class="btn btn-admin-nav" title="لوحة التحكم"><i class="fas fa-cog"></i></a>
+                <button class="dark-toggle" aria-label="تبديل الوضع الليلي">&#9790;</button>
+                <div class="nav-toggle" aria-label="القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- هيدر الصفحة مع مسار التنقل -->
+    <section class="page-header">
+        <div class="container">
+            <h1>متابعة الطلب</h1>
+            <p>تتبع تفصيلي لطلبك ومعرفة كل مراحل الغسيل والتسليم</p>
+            <div class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span class="separator"><i class="fas fa-chevron-left"></i></span>
+                <span>متابعة الطلب</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تتبع الطلب التفصيلي -->
+    <section class="section">
+        <div class="tracking-container">
+            <div class="orders-form-wrapper">
+                <!-- نموذج التتبع التفصيلي -->
+                <div class="tracking-form card glass-card">
+                    <h2><i class="fas fa-clipboard-list"></i> متابعة تفصيلية لطلبك</h2>
+                    <form id="trackingForm2">
+                        <div class="form-group">
+                            <label for="orderNumber2">رقم الطلب</label>
+                            <input type="text" id="orderNumber2" name="orderNumber" placeholder="أدخل رقم الطلب" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email2">البريد الإلكتروني</label>
+                            <input type="email" id="email2" name="email" placeholder="أدخل بريدك الإلكتروني" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary ripple">
+                            <i class="fas fa-search"></i>
+                            تتبع
+                        </button>
+                    </form>
+                </div>
+
+                <!-- نتيجة التتبع التفصيلي -->
+                <div class="tracking-result" id="trackingResult2">
+                    <!-- رأس النتيجة -->
+                    <div class="tracking-header">
+                        <span class="tracking-order-id" id="resultOrderId2">رقم الطلب: #DC-20260720</span>
+                        <span class="tracking-status status-processing" id="resultStatus2">جاري الغسيل</span>
+                    </div>
+
+                    <!-- تفاصيل الطلب -->
+                    <div class="tracking-details">
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-calendar-check"></i></div>
+                            <div class="detail-info">
+                                <span class="detail-label">موعد الاستلام</span>
+                                <span class="detail-value" id="resultPickup2">2026/07/18 - 10:30 ص</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-truck"></i></div>
+                            <div class="detail-info">
+                                <span class="detail-label">موعد التسليم المتوقع</span>
+                                <span class="detail-value" id="resultDelivery2">2026/07/21 - 05:00 م</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-money-bill-wave"></i></div>
+                            <div class="detail-info">
+                                <span class="detail-label">المبلغ المستحق</span>
+                                <span class="detail-value" id="resultAmount2">150 ر.س</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-user-tie"></i></div>
+                            <div class="detail-info">
+                                <span class="detail-label">المندوب المسؤول</span>
+                                <span class="detail-value" id="resultDelegate2">خالد العمري</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- شريط التقدم التفصيلي -->
+                    <div class="tracking-progress">
+                        <div class="progress-steps">
+                            <div class="step completed">
+                                <div class="step-circle"><i class="fas fa-check"></i></div>
+                                <span class="step-label">استلام</span>
+                                <span class="step-date">18/07 - 10:30 ص</span>
+                            </div>
+                            <div class="step active">
+                                <div class="step-circle"><i class="fas fa-soap"></i></div>
+                                <span class="step-label">غسيل</span>
+                                <span class="step-date">18/07 - 11:00 ص</span>
+                            </div>
+                            <div class="step">
+                                <div class="step-circle"><i class="fas fa-iron"></i></div>
+                                <span class="step-label">كي/تجهيز</span>
+                                <span class="step-date">-</span>
+                            </div>
+                            <div class="step">
+                                <div class="step-circle"><i class="fas fa-box-open"></i></div>
+                                <span class="step-label">جاهز/تسليم</span>
+                                <span class="step-date">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>جاهز لتجربة النظافة الألمانية؟</h2>
+            <p>اطلب خدمتك الآن واستمتع بأفضل تجربة غسيل وتنظيف</p>
+            <div class="cta-buttons">
+                <a href="orders.html" class="btn btn-primary btn-lg ripple">
+                    <i class="fas fa-calendar-check"></i>
+                    اطلب الآن
+                </a>
+                <a href="https://wa.me/201274320769" target="_blank" class="btn btn-whatsapp btn-lg ripple">
+                    <i class="fab fa-whatsapp"></i>
+                    واتساب مباشر
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الموقع -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Dry Clean <span style="color:var(--secondary)">الألماني</span></h3>
+                    <p>نقدم خدمات غسيل وتنظيف احترافية بأعلى معايير الجودة العالمية. رضا عملائنا هو شرفنا.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="prices.html">الأسعار</a></li>
+                        <li><a href="tracking.html">تتبع الطلب</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="services.html">غسيل الملابس</a></li>
+                        <li><a href="services.html">التنظيف الجاف</a></li>
+                        <li><a href="services.html">غسيل السجاد</a></li>
+                        <li><a href="services.html">غسيل الستائر</a></li>
+                        <li><a href="services.html">تنظيف المفروشات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <div class="contact-line">
+                        <span><i class="fas fa-map-marker-alt"></i></span>
+                        <span>مدينة الشروق مول فيوتشر 2 بجوار مكتب بريد اسكان المستقبل</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fas fa-phone"></i></span>
+                        <span dir="ltr">+20 123 456 7890</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fab fa-whatsapp"></i></span>
+                        <span dir="ltr">+20 123 456 7890</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fas fa-envelope"></i></span>
+                        <span>info@dryclean-german.com</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fas fa-clock"></i></span>
+                        <span>يوميًا: 8 صباحًا - 10 مساءً</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dry Clean الألماني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-top" aria-label="العودة للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- زر واتساب العائم -->
+    <a href="https://wa.me/201274320769" target="_blank" class="whatsapp-float" aria-label="تواصل واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>

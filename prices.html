@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="أسعار خدمات الغسيل والكي في Dry Clean الألماني - أسعار مناسبة لجميع الخدمات">
+    <meta name="keywords" content="أسعار, غسيل, كي, تنظيف جاف, سجاد, ستائر, أحذية, بطاطين, مفروشات">
+    <meta name="author" content="Dry Clean الألماني">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Dry Clean الألماني | الأسعار">
+    <meta property="og:description" content="أسعار خدمات الغسيل والكي في Dry Clean الألماني">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <title>Dry Clean الألماني | الأسعار</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div class="loading-screen">
+        <div class="loading-logo">Dry Clean <span>الألماني</span></div>
+        <div class="loading-spinner"></div>
+    </div>
+
+    <div class="nav-overlay"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <div class="brand-icon"><i class="fas fa-tshirt"></i></div>
+                <span>Dry Clean <span style="color:var(--secondary)">الألماني</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html">من نحن</a>
+                <a href="services.html">خدماتنا</a>
+                <a href="prices.html" class="active">الأسعار</a>
+                <a href="orders.html">تتبع الطلب</a>
+                <a href="contact.html">تواصل معنا</a>
+            </div>
+            <div class="nav-actions">
+                <a href="admin/index.php" class="btn btn-admin-nav" title="لوحة التحكم"><i class="fas fa-cog"></i></a>
+                <button class="dark-toggle" aria-label="تبديل الوضع الليلي">&#9790;</button>
+                <div class="nav-toggle" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>الأسعار</h1>
+            <p>أسعار مناسبة لجميع خدماتنا - اختر الخدمة المناسبة لك</p>
+            <div class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span class="separator"><i class="fas fa-chevron-left"></i></span>
+                <span>الأسعار</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services-section">
+        <div class="container">
+
+            <div class="prices-search" style="max-width:500px;margin:0 auto 40px;position:relative;">
+                <input type="text" id="priceSearch" placeholder="ابحث عن خدمة أو سعر..." style="width:100%;padding:15px 20px 15px 50px;border-radius:50px;background:var(--white);border:2px solid var(--silver-light);font-size:1rem;color:var(--text-dark);transition:border-color 0.3s ease;font-family:var(--font-main);">
+                <span style="position:absolute;left:20px;top:50%;transform:translateY(-50%);color:var(--silver);font-size:1.1rem;"><i class="fas fa-search"></i></span>
+            </div>
+
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="tab-iron">كي فقط</button>
+                <button class="tab-btn" data-tab="tab-clean">تنظيف + كي</button>
+                <button class="tab-btn" data-tab="tab-carpet">السجاد</button>
+                <button class="tab-btn" data-tab="tab-curtains">الستائر</button>
+                <button class="tab-btn" data-tab="tab-shoes">الأحذية</button>
+                <button class="tab-btn" data-tab="tab-blankets">البطاطين</button>
+                <button class="tab-btn" data-tab="tab-furniture">المفروشات</button>
+            </div>
+
+            <!-- كي فقط -->
+            <div class="tab-content active" id="tab-iron">
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+                        <h3>قميص رجالي</h3>
+                        <p>كي فقط</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">15 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-vest"></i></div>
+                        <h3>بنطلون جينز</h3>
+                        <p>كي فقط</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">20 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-person-dress"></i></div>
+                        <h3>فستان صيفي</h3>
+                        <p>كي فقط</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">25 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+                        <h3>بدلة رسمية</h3>
+                        <p>كي فقط</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">40 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-mitten"></i></div>
+                        <h3>معطف شتوي</h3>
+                        <p>كي فقط</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">50 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- تنظيف + كي -->
+            <div class="tab-content" id="tab-clean">
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+                        <h3>قميص قطن</h3>
+                        <p>تنظيف + كي</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">30 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+                        <h3>قميص حرير</h3>
+                        <p>تنظيف + كي</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">40 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-vest"></i></div>
+                        <h3>بنطلون قماش</h3>
+                        <p>تنظيف + كي</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">35 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-person-dress"></i></div>
+                        <h3>فستان سهرة</h3>
+                        <p>تنظيف + كي</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">60 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+                        <h3>بدلة كاملة</h3>
+                        <p>تنظيف + كي</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">80 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-mitten"></i></div>
+                        <h3>معطف جلد</h3>
+                        <p>تنظيف + كي</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">90 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- السجاد -->
+            <div class="tab-content" id="tab-carpet">
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-rug"></i></div>
+                        <h3>سجاد 2×3 متر</h3>
+                        <p>غسيل وتنظيف عميق</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">150 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-rug"></i></div>
+                        <h3>سجاد 3×4 متر</h3>
+                        <p>غسيل وتنظيف عميق</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">250 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-rug"></i></div>
+                        <h3>سجاد كبير 4×5 متر</h3>
+                        <p>غسيل وتنظيف عميق</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">350 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-rug"></i></div>
+                        <h3>بسط صغيرة</h3>
+                        <p>غسيل وتنظيف</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">80 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-rug"></i></div>
+                        <h3>سجاد صوف</h3>
+                        <p>غسيل وتنظيف خاص</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">300 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الستائر -->
+            <div class="tab-content" id="tab-curtains">
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-blinds"></i></div>
+                        <h3>ستارة قماش قطن</h3>
+                        <p>غسيل وتجعيد</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">50 جنيه/متر</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-blinds"></i></div>
+                        <h3>ستارة ساتان</h3>
+                        <p>غسيل وتجعيد</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">60 جنيه/متر</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-blinds"></i></div>
+                        <h3>ستارة مخمل</h3>
+                        <p>غسيل وتجعيد</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">70 جنيه/متر</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-blinds"></i></div>
+                        <h3>ستارة شيفون</h3>
+                        <p>غسيل وتجعيد</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">45 جنيه/متر</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-fan"></i></div>
+                        <h3>غطاء مكيف</h3>
+                        <p>غسيل وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">40 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الأحذية -->
+            <div class="tab-content" id="tab-shoes">
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3>حذاء رياضي</h3>
+                        <p>تنظيف وعناية</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">60 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3>حذاء جلد كلاسيك</h3>
+                        <p>تنظيف ولمعان</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">80 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3>بوت شتوي</h3>
+                        <p>تنظيف وعناية</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">90 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3>صندل</h3>
+                        <p>تنظيف وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">40 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3>حذاء أطفال</h3>
+                        <p>تنظيف وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">35 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- البطاطين -->
+            <div class="tab-content" id="tab-blankets">
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-bed"></i></div>
+                        <h3>بطانية صيفية</h3>
+                        <p>غسيل وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">80 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-bed"></i></div>
+                        <h3>بطانية شتوية</h3>
+                        <p>غسيل وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">120 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-bed"></i></div>
+                        <h3>لحاف سرير</h3>
+                        <p>غسيل وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">150 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-bed"></i></div>
+                        <h3>ملاءة سرير</h3>
+                        <p>غسيل وكي</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">60 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-child"></i></div>
+                        <h3>لحاف أطفال</h3>
+                        <p>غسيل وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">70 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- المفروشات -->
+            <div class="tab-content" id="tab-furniture">
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-couch"></i></div>
+                        <h3>كنبة 2 مقاعد</h3>
+                        <p>تنظيف بالبخار والشامبو</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">200 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-couch"></i></div>
+                        <h3>كنبة 3 مقاعد</h3>
+                        <p>تنظيف بالبخار والشامبو</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">300 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-chair"></i></div>
+                        <h3>كرسي مكتب</h3>
+                        <p>تنظيف وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">80 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-bed"></i></div>
+                        <h3>مفرش سرير</h3>
+                        <p>تنظيف وتعقيم</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">250 جنيه</span></div>
+                    </div>
+                    <div class="service-card stagger-item">
+                        <div class="service-icon"><i class="fas fa-rug"></i></div>
+                        <h3>سجاد صوف كبير</h3>
+                        <p>غسيل وتنظيف خاص</p>
+                        <div style="margin-top:15px;"><span style="font-size:1.5rem;font-weight:900;color:var(--primary);">400 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>هل تريد استفسار عن سعر معين؟</h2>
+            <p>تواصل معنا الآن واحصل على عرض سعر مخصص حسب احتياجاتك</p>
+            <div class="cta-buttons">
+                <a href="orders.html" class="btn btn-primary btn-lg ripple">
+                    <i class="fas fa-calendar-check"></i>
+                    اطلب الآن
+                </a>
+                <a href="https://wa.me/201274320769" target="_blank" class="btn btn-whatsapp btn-lg ripple">
+                    <i class="fab fa-whatsapp"></i>
+                    واتساب مباشر
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Dry Clean <span style="color:var(--secondary)">الألماني</span></h3>
+                    <p>خدمات غسيل وكي احترافية بأعلى معايير الجودة الألمانية</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="prices.html">الأسعار</a></li>
+                        <li><a href="tracking.html">تتبع الطلب</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="services.html">غسيل الملابس</a></li>
+                        <li><a href="services.html">التنظيف الجاف</a></li>
+                        <li><a href="services.html">غسيل السجاد</a></li>
+                        <li><a href="services.html">غسيل الستائر</a></li>
+                        <li><a href="services.html">تنظيف المفروشات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <div class="contact-line">
+                        <span><i class="fas fa-map-marker-alt"></i></span>
+                        <span>مدينة الشروق مول فيوتشر 2 بجوار مكتب بريد اسكان المستقبل</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fas fa-phone"></i></span>
+                        <span dir="ltr">+20 123 456 7890</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fab fa-whatsapp"></i></span>
+                        <span dir="ltr">+20 123 456 7890</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fas fa-envelope"></i></span>
+                        <span>info@dryclean-german.com</span>
+                    </div>
+                    <div class="contact-line">
+                        <span><i class="fas fa-clock"></i></span>
+                        <span>يوميًا: 8 صباحًا - 10 مساءً</span>
+                    </div>
+                    <div style="margin-top:20px;padding-top:15px;border-top:1px solid rgba(255,255,255,0.1);">
+                        <h4 style="margin-bottom:12px;">طرق الدفع</h4>
+                        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                            <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);padding:6px 12px;border-radius:8px;font-size:0.8rem;color:rgba(255,255,255,0.8);">
+                                <i class="fas fa-money-bill-wave" style="color:#e60000;"></i>
+                                <span>فودافون كاش</span>
+                            </div>
+                            <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);padding:6px 12px;border-radius:8px;font-size:0.8rem;color:rgba(255,255,255,0.8);">
+                                <i class="fas fa-bolt" style="color:#fcb045;"></i>
+                                <span>إنستاباي</span>
+                            </div>
+                            <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);padding:6px 12px;border-radius:8px;font-size:0.8rem;color:rgba(255,255,255,0.8);">
+                                <i class="fas fa-store" style="color:#00a651;"></i>
+                                <span>فوري</span>
+                            </div>
+                            <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);padding:6px 12px;border-radius:8px;font-size:0.8rem;color:rgba(255,255,255,0.8);">
+                                <i class="fas fa-university" style="color:var(--secondary);"></i>
+                                <span>تحويل بنكي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dry Clean الألماني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="العودة للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <a href="https://wa.me/201274320769" target="_blank" class="whatsapp-float" aria-label="تواصل واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>
